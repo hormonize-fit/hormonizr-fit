@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HORMONIZE – Premium Home Fitness & Weight Training | Transform From Home</title>
+  <meta name="description"
+    content="HORMONIZE offers premium home fitness coaching, weight training, and body transformation programs. Expert-led online & home training with personalized workout plans for elite results — no gym required." />
+  <meta name="keywords"
+    content="home workout, home fitness coaching, weight training at home, body transformation, home personal trainer, online fitness coach, home gym training, dumbbell workout" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== Preloader ========== -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo"><img src="assets/logo.png" alt="HORMONIZE" class="preloader-logo-img" /></div>
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== Navigation ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo"><img src="assets/logo.png" alt="HORMONIZE" class="nav-logo-img" /></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#services">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Start Training</a></li>
+      </ul>
+      <div class="nav-hamburger" id="navHamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== Hero Section ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating Icons -->
+    <div class="floating-icons">
+      <div class="float-icon">🏋️</div>
+      <div class="float-icon">💪</div>
+      <div class="float-icon">⚡</div>
+      <div class="float-icon">🔥</div>
+      <div class="float-icon">🎯</div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Home Fitness & Weight Training
+      </div>
+      <h1 class="hero-title">
+        Train Hard,<br /><span class="highlight">From Home</span>
+      </h1>
+      <p class="hero-subtitle">
+        No gym? No excuses. Premium weight training and body transformation coaching delivered to your living room.
+        Science-backed programs, real results.
+      </p>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="100">100+</div>
+          <div class="hero-stat-text">Home Transformations</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="98">98%</div>
+          <div class="hero-stat-text">Client Retention</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="10">10+</div>
+          <div class="hero-stat-text">Years Expertise</div>
+        </div>
+      </div>
+
+      <div class="hero-cta-group">
+        <a href="#contact" class="hero-cta">
+          Start Training
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="#programs" class="hero-cta-secondary">
+          View Programs →
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== About Section ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal-left">
+          <img src="assets/about.png" alt="Coach Abhi – Home Workout Training" />
+          <div class="about-image-decoration"></div>
+          <div class="about-image-badge">
+            <div class="badge-number">100+</div>
+            <div class="badge-text">Home Transformations</div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <span class="section-label">About HORMONIZE</span>
+          <h2 class="section-title">Your Home Is Your <span class="em">New Gym</span></h2>
+          <p class="about-text">
+            HORMONIZE is a premium home fitness & weight training brand built on progressive overload, hormonal
+            optimization, and smart nutrition — all from the comfort of your home. We prove that dumbbells, kettlebells,
+            and bodyweight are enough to build the body you want. Every program is designed around what you have at
+            home, backed by sports science, and tailored to your unique body, schedule, and goals. No fancy machines. No
+            commute. Just results.
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon">🏠</div>
+              <span>Train From Home</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">🏋️</div>
+              <span>Dumbbell & Bodyweight</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">🥗</div>
+              <span>Macro-Based Nutrition</span>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon">⚡</div>
+              <span>Hormonal Optimization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Programs Section ========== -->
+  <section class="programs" id="programs">
+    <div class="container">
+      <div class="programs-header">
+        <span class="section-label reveal">Training Programs</span>
+        <h2 class="section-title reveal">Home Workout Programs <span class="em">That Deliver</span></h2>
+        <p class="section-subtitle reveal">From fat loss to muscle building — every program is designed for your home
+          setup with minimal equipment and maximum results.</p>
+      </div>
+
+      <div class="programs-grid">
+        <div class="program-card reveal-scale">
+          <div class="program-icon teal">🏋️</div>
+          <h3>Home Weight Training</h3>
+          <p>Full-body progressive overload programs using dumbbells, kettlebells, and resistance bands. Compound
+            movements — squats, presses, rows, and deadlifts — all adaptable to your home space and equipment.</p>
+        </div>
+
+        <div class="program-card reveal-scale">
+          <div class="program-icon burgundy">🔥</div>
+          <h3>Home Fat Burn & Shred</h3>
+          <p>High-intensity home circuits combining bodyweight HIIT with dumbbell resistance training. Designed to torch
+            fat, preserve muscle, and build functional endurance — no treadmill needed.</p>
+        </div>
+
+        <div class="program-card reveal-scale">
+          <div class="program-icon gold">💪</div>
+          <h3>Home Muscle Building</h3>
+          <p>Hypertrophy-focused training with tempo work, drop sets, and progressive volume — using just dumbbells and
+            bands. Build defined arms, chest, back, and legs right in your living room.</p>
+        </div>
+
+        <div class="program-card reveal-scale">
+          <div class="program-icon teal">⚡</div>
+          <h3>Hormonal Health & Recovery</h3>
+          <p>Optimize testosterone, cortisol, and insulin through smart training timing, stress management, sleep
+            protocols, and targeted nutrition. Better hormones = better gains, even at home.</p>
+        </div>
+
+        <div class="program-card reveal-scale">
+          <div class="program-icon burgundy">🥗</div>
+          <h3>Custom Nutrition Plans</h3>
+          <p>Macro-calculated meal plans designed around your training — whether you're cutting fat, building lean mass,
+            or maintaining. Simple home-cooked meals. No supplements required.</p>
+        </div>
+
+        <div class="program-card reveal-scale">
+          <div class="program-icon gold">🧘</div>
+          <h3>Mobility & Flexibility</h3>
+          <p>Home stretching and mobility routines to prevent injuries, improve range of motion, and accelerate
+            recovery. Foam rolling protocols, yoga flows, and joint health sessions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Services & Pricing ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header">
+        <span class="section-label reveal">Investment</span>
+        <h2 class="section-title reveal">Choose Your <span class="em">Training</span> Plan</h2>
+        <p class="section-subtitle reveal">Premium home fitness coaching for premium results. Every plan includes
+          personalized programming, nutrition guidance, and expert accountability.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Card 1 -->
+        <div class="pricing-card reveal-scale">
+          <span class="pricing-icon">💬</span>
+          <h3 class="pricing-name">Consulting</h3>
+          <p class="pricing-desc">One-on-one fitness assessment and home workout game plan</p>
+          <div class="pricing-amount"><span class="pricing-currency">₹</span>5,000</div>
+          <p class="pricing-period">per session</p>
+          <ul class="pricing-features">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              60-min body & goal analysis
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Home equipment assessment
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Custom home workout blueprint
+            </li>
+          </ul>
+          <button class="pricing-btn"
+            onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get Started</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="pricing-card reveal-scale">
+          <span class="pricing-icon">👥</span>
+          <h3 class="pricing-name">Online Group Training</h3>
+          <p class="pricing-desc">Live online group sessions from the comfort of your home</p>
+          <div class="pricing-amount"><span class="pricing-currency">₹</span>15,000</div>
+          <p class="pricing-period">per month</p>
+          <ul class="pricing-features">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              12 live home workout sessions
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Structured training plan
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Private community support
+            </li>
+          </ul>
+          <button class="pricing-btn"
+            onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get Started</button>
+        </div>
+
+        <!-- Card 3 (Featured) -->
+        <div class="pricing-card featured reveal-scale">
+          <div class="pricing-popular">Most Popular</div>
+          <span class="pricing-icon">⭐</span>
+          <h3 class="pricing-name">1-on-1 Training</h3>
+          <p class="pricing-desc">Dedicated personal coaching via video calls & daily tracking</p>
+          <div class="pricing-amount"><span class="pricing-currency">₹</span>25,000</div>
+          <p class="pricing-period">per month</p>
+          <ul class="pricing-features">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              20 personal video sessions
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Custom macro meal plan
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              24/7 WhatsApp form checks
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Monthly body composition
+            </li>
+          </ul>
+          <button class="pricing-btn"
+            onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get Started</button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="pricing-card reveal-scale">
+          <span class="pricing-icon">🏠</span>
+          <h3 class="pricing-name">Home Training</h3>
+          <p class="pricing-desc">Premium in-person training at your home — coach comes to you</p>
+          <div class="pricing-amount"><span class="pricing-currency">₹</span>40,000</div>
+          <p class="pricing-period">per month</p>
+          <ul class="pricing-features">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              In-home personal training
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Home gym setup guidance
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Full nutrition management
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              VIP priority scheduling
+            </li>
+          </ul>
+          <button class="pricing-btn"
+            onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Testimonials ========== -->
+  <!--<section class="testimonials" id="testimonials">
+    <div class="testimonials-bg" id="testimonialsBg"></div>
+    <div class="testimonials-overlay"></div>
+    <div class="container">
+      <div class="testimonials-header">
+        <span class="section-label reveal">Client Results</span>
+        <h2 class="section-title reveal">Real Home <span class="em-gold">Transformations</span></h2>
+        <p class="section-subtitle reveal">Our clients prove every day that you don't need a gym to build your dream
+          body. Just commitment, dumbbells, and the right coach.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            I had zero gym experience and only a pair of dumbbells at home. In 5 months, I went from 92kg to 74kg. The
+            home workout plan was so well-structured — progressive overload with just dumbbells and bodyweight. My wife
+            started training too!
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">R</div>
+            <div class="testimonial-info">
+              <h4>Rahul K.</h4>
+              <p>Lost 18kg • Home Training • 5 Months</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            As a working mom, going to the gym was impossible. HORMONIZE gave me a 30-minute home workout routine with
+            kettlebells that actually works. Down 14kg, PCOS symptoms managed, and I train while my kids play. Total
+            game-changer.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div class="testimonial-info">
+              <h4>Ananya S.</h4>
+              <p>Home Fat Loss • Working Mom • 6 Months</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            Built a small home gym on Coach's recommendation — just an adjustable dumbbell set and a bench. 6kg of lean
+            muscle gained in 4 months, all from home. The video call form-checks kept my technique perfect. Worth every
+            rupee.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">V</div>
+            <div class="testimonial-info">
+              <h4>Vikram M.</h4>
+              <p>Home Muscle Building • 4 Months</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ========== Contact Section ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-label reveal">Get Started</span>
+          <h2 class="section-title reveal">Ready to <span class="em">Train From Home</span>?</h2>
+          <p class="section-subtitle reveal">Take the first step towards your strongest self. Tell us your goals and
+            what equipment you have at home — we'll build your perfect home training program.</p>
+
+          <div class="contact-details reveal">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📧</div>
+              <div>
+                <h4>Email</h4>
+                <p>hormonize.fit@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p>+91 90924 82230</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-social reveal">
+            <a href="#" class="social-link" aria-label="Instagram" id="social-instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook" id="social-facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube" id="social-youtube">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z">
+                </path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper reveal-right">
+          <h3 class="contact-form-title">Book Your Free Consultation</h3>
+          <p class="contact-form-subtitle">Tell us your goals — we'll build your home training plan.</p>
+          <form id="contactForm" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Your Fitness Goals & Equipment</label>
+              <textarea id="contact-message" name="message"
+                placeholder="E.g., lose 15kg with dumbbells at home, build muscle with resistance bands..."
+                required></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="form-submit-btn">
+              Send Message
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo"><img src="assets/logo.png" alt="HORMONIZE" class="footer-logo-img" /></a>
+          <p>Premium home fitness & weight training coaching. Build strength, transform your body, and own your health —
+            no gym required.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About Us</a>
+          <a href="#programs">Programs</a>
+          <a href="#services">Pricing</a>
+          <a href="#testimonials">Results</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Home Programs</h4>
+          <a href="#programs">Home Weight Training</a>
+          <a href="#programs">Home Fat Burn</a>
+          <a href="#programs">Home Muscle Building</a>
+          <a href="#programs">Nutrition Plans</a>
+          <a href="#programs">Hormonal Health</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="mailto:hormonize.fit@gmail.com">hormonize.fit@gmail.com</a>
+          <a href="tel:+919092482230">+91 90924 82230</a>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z">
+                </path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <span>HORMONIZE</span>. All rights reserved.</p>
+        <p>Your home. Your rules. Your transformation. 💪</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== WhatsApp Floating Button ========== -->
+  <a href="https://wa.me/919092482230" target="_blank" rel="noopener noreferrer" class="whatsapp-btn" id="whatsapp-btn"
+    aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+      <path
+        d="M16.004 0h-.008C7.174 0 .002 7.174.002 16c0 3.5 1.128 6.744 3.046 9.378L1.04 31.502l6.35-2.04A15.91 15.91 0 0 0 16.004 32C24.826 32 32 24.826 32 16S24.826 0 16.004 0zm9.31 22.598c-.39 1.1-1.932 2.014-3.172 2.28-.85.18-1.96.324-5.696-1.224-4.782-1.98-7.858-6.826-8.096-7.142-.228-.316-1.918-2.556-1.918-4.874 0-2.318 1.214-3.456 1.646-3.928.39-.428 1.026-.622 1.634-.622.196 0 .372.01.53.018.47.02.706.048 1.016.786.39.924 1.34 3.272 1.458 3.51.118.238.238.554.078.868-.148.324-.278.468-.516.738-.238.27-.464.476-.702.766-.218.252-.464.522-.196.992.268.46 1.192 1.966 2.56 3.184 1.76 1.566 3.242 2.052 3.702 2.278.47.228.742.192 1.016-.118.278-.316 1.186-1.38 1.502-1.854.31-.468.626-.39 1.056-.232.434.148 2.76 1.302 3.232 1.54.47.238.786.354.902.554.118.196.118 1.15-.272 2.26z" />
+    </svg>
+    <span class="whatsapp-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- ========== JavaScript ========== -->
+  <script src="script.js"></script>
+</body>
+
+</html>
